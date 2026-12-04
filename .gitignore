@@ -18,6 +18,8 @@ ai-service/.env
 frontend/dist/
 dist/
 build/
+.netlify/
+frontend/.netlify/
 
 # Uploaded private files & logs
 backend/uploads/*
